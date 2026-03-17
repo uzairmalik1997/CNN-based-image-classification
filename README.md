@@ -16,7 +16,7 @@ This project focuses on building an intelligent system to recognize **American S
 - Prediction on unseen ASL gesture images
 
 ## Technologies Used
-- Python 🐍
+- Python 
 - TensorFlow / Keras
 - NumPy & Pandas
 - Matplotlib & Seaborn
@@ -35,8 +35,8 @@ This project focuses on building an intelligent system to recognize **American S
 - Expand dataset for better generalization
 
 
-## 🤝 Contribution
+## Contribution
 Contributions are welcome! Feel free to fork this repository and submit a pull request.
 
-## 📜 License
+## License
 This project is open-source and available under the MIT License.
